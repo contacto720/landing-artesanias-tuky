@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "_stitch_export/**",
+      "images/originales/**",
+      "images/instagram/**",
+      "video/**"
+    ]
+  }
+}

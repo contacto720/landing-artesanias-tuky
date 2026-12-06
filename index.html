@@ -1,0 +1,689 @@
+﻿<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artesanías Tuky — Textilería, Bijutería, Cerería y Jabones Artesanales</title>
+  <meta name="description" content="Artesanías Tuky por Carla Vega Lomparte. Carteras tejidas a mano, bijutería con miyuki y cuarzos, cerería religiosa y jabones artesanales. Envíos a todo el Perú.">
+  <meta name="keywords" content="Artesanías Tuky, carteras tejidas a mano, macramé, bijutería miyuki, velas de santos, jabones artesanales, Perú, Carla Vega Lomparte">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/jpeg" href="./images/logo-tuky.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Artesanías Tuky — Piezas únicas hechas a mano">
+  <meta property="og:description" content="Textilería, bijutería fina, cerería devocional y jabones artesanales hechos a mano en Perú. Pedidos directos por WhatsApp.">
+  <meta property="og:image" content="./images/fotostudio/hero_tuky.webp">
+  <meta property="og:locale" content="es_PE">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'light-primary': '#A60822',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C92A37',
+        'light-on-primary-container': '#FFE5E4',
+        'light-secondary': '#9D4041',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF8D8B',
+        'light-on-secondary-container': '#772427',
+        'light-tertiary': '#005B65',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007582',
+        'light-on-tertiary-container': '#BBF5FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#271817',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F0D4D2',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E7',
+        'light-surface-container-high': '#FEE2E0',
+        'light-surface-container-highest': '#F9DCDA',
+        'light-on-surface': '#271817',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F706E',
+        'light-outline-variant': '#E3BEBC',
+        'light-inverse-surface': '#3D2C2B',
+        'light-inverse-on-surface': '#FFEDEB',
+        'light-inverse-primary': '#FFB3B0',
+        'dark-primary': '#FFB3B0',
+        'dark-on-primary': '#680010',
+        'dark-primary-container': '#C92A37',
+        'dark-on-primary-container': '#FFE5E4',
+        'dark-secondary': '#FFB3B0',
+        'dark-on-secondary': '#601217',
+        'dark-secondary-container': '#7E292C',
+        'dark-on-secondary-container': '#FF9996',
+        'dark-tertiary': '#7ED3E2',
+        'dark-on-tertiary': '#00363D',
+        'dark-tertiary-container': '#007582',
+        'dark-on-tertiary-container': '#BBF5FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E100F',
+        'dark-on-background': '#F9DCDA',
+        'dark-surface': '#1E100F',
+        'dark-surface-dim': '#1E100F',
+        'dark-surface-bright': '#473534',
+        'dark-surface-container-lowest': '#180B0A',
+        'dark-surface-container-low': '#271817',
+        'dark-surface-container': '#2B1C1B',
+        'dark-surface-container-high': '#362625',
+        'dark-surface-container-highest': '#423030',
+        'dark-on-surface': '#F9DCDA',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E3BEBC',
+        'dark-outline': '#AA8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#F9DCDA',
+        'dark-inverse-on-surface': '#3D2C2B',
+        'dark-inverse-primary': '#B81C2D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Gelasio"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=PT+Mono&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    dialog::backdrop {
+      background-color: rgba(39, 24, 23, 0.55);
+    }
+    .bg-craft-pattern {
+      background-image:
+        linear-gradient(rgba(255, 248, 247, 0.62), rgba(255, 248, 247, 0.62)),
+        url('./images/bg-pattern.webp');
+      background-repeat: repeat;
+      background-size: 380px auto;
+    }
+  </style>
+</head>
+<body class="bg-light-surface bg-craft-pattern text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-light-inverse-surface text-light-inverse-on-surface py-2 px-page-margin text-center">
+    <p class="font-label text-label-sm uppercase inline-flex items-center justify-center gap-gutter-sm" data-design-text-token="label-sm">
+      <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_shipping</span>
+      <span>Envíos a todo el Perú · Pedidos directos por WhatsApp al 951 407 435</span>
+    </p>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-md">
+      <a href="#inicio" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="./images/logo-tuky.webp" alt="Logo Artesanías Tuky" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">Artesanías Tuky</span>
+          <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Taller artesanal</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Navegación principal">
+        <a href="#rubros" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Rubros</a>
+        <a href="#catalogo" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Catálogo</a>
+        <a href="#sobre-mi" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Sobre mí</a>
+        <a href="#redes" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Redes</a>
+      </nav>
+
+      <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20gustar%C3%ADa%20ver%20su%20cat%C3%A1logo%20disponible%20por%20WhatsApp." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+        <span class="hidden sm:inline" data-design-text-token="label-lg">Escribir al WhatsApp</span>
+        <span class="sm:hidden" data-design-text-token="label-lg">WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Centered Editorial Hero + Bento Showcase -->
+    <section id="inicio" class="max-w-7xl mx-auto px-page-margin pt-gutter-xl pb-section">
+      <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-md mb-gutter-xl">
+        <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-primary font-label text-label-sm uppercase">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+          <span data-design-text-token="label-sm">+150 clientas satisfechas · Hecho a mano en Perú</span>
+        </span>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Piezas únicas hechas a mano con alma artesanal</h1>
+
+        <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+          Descubre nuestras cuatro especialidades hechas a mano y coordina tu pedido directo al WhatsApp 951 407 435.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+          <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20quiero%20consultar%20por%20sus%20piezas%20artesanales." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Pedir por WhatsApp</span>
+          </a>
+          <a href="#catalogo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg">Ver catálogo completo</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bento Hero Visual + 4 Rubro Quick-Jump Tiles -->
+      <div id="rubros" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+        <div class="lg:col-span-6 rounded-xl overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-md">
+          <img src="./images/fotostudio/hero_tuky.webp" alt="Colección artesanal de Artesanías Tuky" class="w-full h-full min-h-80 object-cover">
+        </div>
+
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <button type="button" onclick="jumpToCategory(&#39;textileria&#39;)" class="text-left rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Rubro 01</span>
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_outward</span>
+            </div>
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Textilería &amp; Algodón</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Carteras tejidas, cuerdas de algodón y macramé, bolsas decoradas.</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="jumpToCategory(&#39;bijuteria&#39;)" class="text-left rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Rubro 02</span>
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_outward</span>
+            </div>
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Bijutería Fina</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Miyuki, muranos, mostacillas checas, perlas y cuarzos naturales.</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="jumpToCategory(&#39;cereria&#39;)" class="text-left rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Rubro 03</span>
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_outward</span>
+            </div>
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Cerería e Imágenes</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Velas de imágenes religiosas y decorativas.</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="jumpToCategory(&#39;jabones&#39;)" class="text-left rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Rubro 04</span>
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_outward</span>
+            </div>
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Manualidades</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Jabones artesanales, llaveros y figuras 3D.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section: 2-Column Horizontal Boutique Cards -->
+    <section id="catalogo" class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-gutter-xl">
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-primary block mb-1" data-design-text-token="label-sm">Vitrina del taller</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Piezas destacadas para pedir hoy</h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filtrar por rubro artesanal">
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-chip inline-flex items-center px-gutter-md py-2 rounded-full font-label text-label-lg bg-light-primary text-light-on-primary">
+            <span data-design-text-token="label-lg">Todo</span>
+          </button>
+          <button type="button" data-filter="textileria" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-2 rounded-full font-label text-label-lg hover:bg-light-surface-container bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+            <span data-design-text-token="label-lg">Textilería</span>
+          </button>
+          <button type="button" data-filter="bijuteria" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-2 rounded-full font-label text-label-lg hover:bg-light-surface-container bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+            <span data-design-text-token="label-lg">Bijutería</span>
+          </button>
+          <button type="button" data-filter="cereria" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-2 rounded-full font-label text-label-lg hover:bg-light-surface-container bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+            <span data-design-text-token="label-lg">Cerería</span>
+          </button>
+          <button type="button" data-filter="jabones" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-2 rounded-full font-label text-label-lg hover:bg-light-surface-container bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant">
+            <span data-design-text-token="label-lg">Jabones &amp; 3D</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Horizontal Split Cards Grid (2 columns on desktop) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+
+        <!-- Item 1 -->
+        <article data-category="textileria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+          <div class="sm:col-span-5 bg-light-surface-container-low">
+            <img src="./images/fotostudio/ejemplo_textileria.webp" alt="Cartera Tejida en Algodón" class="w-full h-full min-h-56 object-cover">
+          </div>
+          <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Textilería</span>
+                <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 85</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Cartera Tejida en Algodón</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Tejida a mano en tejido de punto con cordón de algodón resistente para uso diario.</p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="openQuickView(&#39;cartera-tejida&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista rápida</span>
+              </button>
+              <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20la%20Cartera%20Tejida%20en%20Algod%C3%B3n%20(Desde%20S%2F%2085)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article data-category="textileria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+          <div class="sm:col-span-5 bg-light-surface-container-low">
+            <img src="./images/fotostudio/prod_bolsa_pintada.webp" alt="Bolsa de Tela Pintada a Mano" class="w-full h-full min-h-56 object-cover">
+          </div>
+          <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Textilería</span>
+                <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 55</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Bolsas Decorativas</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Lienzo de algodón grueso ilustrado lavables.</p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="openQuickView(&#39;bolsa-pintada&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista rápida</span>
+              </button>
+              <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20la%20Bolsa%20de%20Tela%20Pintada%20a%20Mano%20(Desde%20S%2F%2055)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article data-category="textileria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+          <div class="sm:col-span-5 bg-light-surface-container-low">
+            <img src="./images/fotostudio/prod_macrame.webp" alt="Porta Macetero en Macramé" class="w-full h-full min-h-56 object-cover">
+          </div>
+          <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Home</span>
+                <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 50</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Artículos para el hogar</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Variedad de articulos para el hogar en algodón y macramé</p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="openQuickView(&#39;porta-macetero&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista rápida</span>
+              </button>
+              <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20el%20Porta%20Macetero%20en%20Macram%C3%A9%20(Desde%20S%2F%2050)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article data-category="bijuteria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+          <div class="sm:col-span-5 bg-light-surface-container-low">
+            <img src="./images/fotostudio/ejemplo_bijuteria.webp" alt="Pulsera Miyuki y Cuarzo Rosa" class="w-full h-full min-h-56 object-cover">
+          </div>
+          <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Pintura</span>
+                <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 48</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Variedad de artículos</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Adornos para el hogar de ceramica pintados.</p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="openQuickView(&#39;pulsera-miyuki&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista rápida</span>
+              </button>
+              <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20la%20Pulsera%20Miyuki%20y%20Cuarzo%20Rosa%20(Desde%20S%2F%2048)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Item 5 -->
+        <article data-category="bijuteria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+          <div class="sm:col-span-5 bg-light-surface-container-low">
+            <img src="./images/fotostudio/prod_collar_murano.webp" alt="Collar Murano y Piedras Semipreciosas" class="w-full h-full min-h-56 object-cover">
+          </div>
+          <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Bijutería</span>
+                <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 75</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Pulseras Variadas</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">PuCristales murano, mostacillas checas y piedras semipreciosas engarzadas a mano. <span style="letter-spacing: 0.1px;">miyuki japonesas combinadas con perlas y cuarzo natural.</span></p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="openQuickView(&#39;collar-murano&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista rápida</span>
+              </button>
+              <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20el%20Collar%20Murano%20y%20Amatista%20(Desde%20S%2F%2075)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Item 6 -->
+        <article data-category="cereria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+          <div class="sm:col-span-5 bg-light-surface-container-low">
+            <img src="./images/fotostudio/ejemplo_cereria.webp" alt="Velas de Santos y Cirios" class="w-full h-full min-h-56 object-cover">
+          </div>
+          <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Cerería</span>
+                <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 40</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Velas de motivos religiosos y decorativos</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Imágenes religiosas, cirios y figuras decorativas moldeadas en cera artesanal.</p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="openQuickView(&#39;velas-santos&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista rápida</span>
+              </button>
+              <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesan%20las%20Velas%20de%20Santos%20y%20Cirios%20(Desde%20S%2F%2040)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Item 7 -->
+        <article data-category="jabones" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+          <div class="sm:col-span-5 bg-light-surface-container-low">
+            <img src="./images/fotostudio/ejemplo_jabones_3d.webp" alt="Jabones Artesanales Botánicos" class="w-full h-full min-h-56 object-cover">
+          </div>
+          <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Jabonería</span>
+                <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 32</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Jabones Artesanales</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Barras naturales de soya y parafina aromaticos para tu deleite.</p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="openQuickView(&#39;jabones-artesanales&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista rápida</span>
+              </button>
+              <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesan%20los%20Jabones%20Artesanales%20(Desde%20S%2F%2032)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Item 8 -->
+        <article data-category="jabones" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
+          <div class="sm:col-span-5 bg-light-surface-container-low">
+            <img src="./images/fotostudio/prod_llaveros_3d.webp" alt="Llaveros Tejidos en 3D" class="w-full h-full min-h-56 object-cover">
+          </div>
+          <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Manualidades</span>
+                <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 25</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg"> Llaveros y articulos en 3D</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Llaveros personalizados y artículos diversos en 3D</p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="openQuickView(&#39;llaveros-3d&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista rápida</span>
+              </button>
+              <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesan%20los%20Llaveros%20Tejidos%20en%203D%20(Desde%20S%2F%2025)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Combined Artisan Story + Custom Order Split -->
+    <section id="sobre-mi" class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <!-- Artisan Card -->
+        <div class="lg:col-span-7 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+          <div class="md:col-span-5 rounded-lg overflow-hidden bg-light-surface-container-low">
+            <img src="./images/fotostudio/artesana_carla.webp" alt="Carla Vega Lomparte - Artesanías Tuky" class="w-full aspect-[3/4] object-cover">
+          </div>
+          <div class="md:col-span-7 flex flex-col gap-gutter-md">
+            <div>
+              <span class="font-label text-label-sm uppercase text-light-primary block mb-1" data-design-text-token="label-sm">Sobre la artesana</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Artesanías Tuky</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              +150 clientas satisfechas respaldan nuestro taller. Cada cartera, joya en piedras naturales, vela devocional y jabón artesanal se crea a mano con dedicación y envío directo a todo el Perú.
+            </p>
+            <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+              <p class="font-mono text-mono-md font-bold text-light-on-surface tabular-nums" data-design-text-token="mono-md">WhatsApp: +51 951 407 435</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant break-all" data-design-text-token="body-sm">Correo: artesaniastuky.pe@gmail.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Order Card -->
+        <div id="personaliza" class="lg:col-span-5 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col justify-between gap-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase text-light-primary block mb-1" data-design-text-token="label-sm">Pedidos a medida</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface mb-2" data-design-text-token="headline-md">¿Buscas algo especial?</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant mb-gutter-md" data-design-text-token="body-sm">Elige tu interés y abre WhatsApp con el mensaje listo.</p>
+            <div class="flex flex-wrap gap-gutter-xs mb-gutter-md">
+              <button type="button" onclick="selectCustomTopic(this, &#39;Cartera o bolsa pintada a mano&#39;)" aria-pressed="true" class="custom-topic-btn px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Carteras</button>
+              <button type="button" onclick="selectCustomTopic(this, &#39;Bijutería con cuarzos y miyuki&#39;)" aria-pressed="false" class="custom-topic-btn px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg">Bijutería</button>
+              <button type="button" onclick="selectCustomTopic(this, &#39;Velas de santos o cirios&#39;)" aria-pressed="false" class="custom-topic-btn px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg">Cerería</button>
+              <button type="button" onclick="selectCustomTopic(this, &#39;Jabones artesanales y llaveros 3D&#39;)" aria-pressed="false" class="custom-topic-btn px-gutter-md py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg">Jabones &amp; 3D</button>
+            </div>
+            <p id="custom-wa-preview" class="font-body text-body-sm italic text-light-on-surface p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant" data-design-text-token="body-sm">
+              &#34;Hola Artesanías Tuky, quiero consultar por: Cartera o bolsa pintada a mano.&#34;
+            </p>
+          </div>
+
+          <a id="custom-wa-link" href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20quiero%20consultar%20por%3A%20Cartera%20o%20bolsa%20pintada%20a%20mano." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Enviar consulta por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social & Community Strip -->
+    <section id="redes" class="bg-light-surface-container-low/70 border-t border-light-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+        <a href="https://www.instagram.com/artesaniastuky.pe/" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:bg-light-surface-container transition-colors flex items-center justify-between gap-gutter-sm">
+          <div>
+            <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Instagram</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">@artesaniastuky.pe</p>
+          </div>
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a href="https://web.facebook.com/profile.php?id=61554543697973" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:bg-light-surface-container transition-colors flex items-center justify-between gap-gutter-sm">
+          <div>
+            <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Facebook</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Artesanías Tuky</p>
+          </div>
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a href="https://linktr.ee/artesaniastuky.pe?utm_source=linktree_profile_share" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:bg-light-surface-container transition-colors flex items-center justify-between gap-gutter-sm">
+          <div>
+            <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Linktree</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Enlaces oficiales</p>
+          </div>
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a href="https://wa.me/51951407435" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md hover:bg-light-surface-container transition-colors flex items-center justify-between gap-gutter-sm">
+          <div>
+            <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">WhatsApp</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">+51 951 407 435</p>
+          </div>
+          <span class="material-symbols-outlined text-whatsapp" aria-hidden="true">chat</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-gutter-xl px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="./images/logo-tuky.webp" alt="Logo Artesanías Tuky" class="w-9 h-9 rounded-full object-cover">
+        <div>
+          <p class="font-headline text-title-md" data-design-text-token="title-md">Artesanías Tuky</p>
+          <p class="font-body text-body-sm opacity-90" data-design-text-token="body-sm">Textilería · Bijutería · Cerería · Jabones Artesanales</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg">
+        <a href="mailto:artesaniastuky.pe@gmail.com" class="inline-flex items-center gap-gutter-xs font-body text-body-sm hover:underline">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+          <span data-design-text-token="body-sm">artesaniastuky.pe@gmail.com</span>
+        </a>
+        <a href="https://wa.me/51951407435" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-sm hover:underline">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="body-sm">+51 951 407 435</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <dialog id="quick-view-modal" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-lg max-w-2xl w-[92vw] shadow-2xl m-auto">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <span id="qv-category" class="font-label text-label-sm uppercase text-light-primary block" data-design-text-token="label-sm">Categoría</span>
+        <h2 id="qv-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Nombre</h2>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;quick-view-modal&#39;).close()" aria-label="Cerrar" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <div class="aspect-square rounded-md overflow-hidden bg-light-surface-container-low border border-light-outline-variant">
+        <img id="qv-image" src="./images/fotostudio/ejemplo_textileria.webp" alt class="w-full h-full object-cover">
+      </div>
+      <div class="flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <p id="qv-price" class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 85</p>
+          <p id="qv-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md"></p>
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <span class="font-label text-label-sm uppercase text-light-primary block mb-0.5" data-design-text-token="label-sm">Materiales &amp; detalles</span>
+            <p id="qv-details" class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm"></p>
+          </div>
+        </div>
+        <a id="qv-wa-link" href="https://wa.me/51951407435" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Pedir esta pieza por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/app.js"></script>
+
+
+
+</body></html>
+
