@@ -1,6 +1,66 @@
 {
   "textileria": [
     {
+      "src": "./images/galeria/textileria/textileria_551_12.webp",
+      "title": "Cartera Circular Roja con Nudo",
+      "desc": "Cartera circular tejida en cordón rojo intenso con asas largas y cierre frontal mediante tira anudada al centro con fleco."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_11.webp",
+      "title": "Bolso Pastel con Corazones Rosados",
+      "desc": "Bolso tipo canasta tejido en cordón con franjas pastel en rosa, menta y crema, asas combinadas y cinco aplicaciones de corazones rosados al frente."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_10.webp",
+      "title": "Sobre Negro con Cadena Dorada",
+      "desc": "Cartera tipo sobre en cordón negro tejido con solapa semicircular concéntrica, placa metálica rectangular y cadena gruesa en color dorado."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_09.webp",
+      "title": "Tote Bag Rayas Terracota Crema",
+      "desc": "Bolso tote grande tejido en cordón con franjas horizontales terracota y crema, asas largas a juego y una borla decorativa colgante al frente."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_08.webp",
+      "title": "Cartera Medialuna Roja Correa Trenzada",
+      "desc": "Cartera medialuna tejida en cordón rojo con etiqueta frontal de cuero, tapa curva y correa larga trenzada en rojo y blanco."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_07.webp",
+      "title": "Tote Bag Rojo Asas Cuero",
+      "desc": "Bolso tote amplio tejido en cordón rojo intenso que combina asas superiores integradas y correas largas de cuero marrón oscuro con remaches metálicos dorados."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_06.webp",
+      "title": "Sobre Tejido a Rayas Celestes",
+      "desc": "Cartera tipo sobre rectangular tejida en cordón con franjas en tonos gris, celeste y crema, solapa semicircular concéntrica y broche plateado."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_05.webp",
+      "title": "Cartera Espiral Terracota y Brillo",
+      "desc": "Bolso cruzado de diseño en espiral bicolor que combina cordón terracota liso con cordón rosado brillante y correa de cuero marrón con mosquetones dorados."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_04.webp",
+      "title": "Mochila Tejida Azul y Gris",
+      "desc": "Mochila artesanal tejida en cordón azul oscuro con bolsillo frontal semicircular en tono gris claro y correas bicolores."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_03.webp",
+      "title": "Cartera Circular Rosa con Perlas",
+      "desc": "Cartera circular tejida en cordón color rosa pastel con asa larga y aplique decorativo de silueta femenina relleno de perlas y un pequeño lazo."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_02.webp",
+      "title": "Bolso Tejido en Aros Coral",
+      "desc": "Cartera tipo bolso elaborada con cordón coral en diseño de aros entrelazados, forro interior rosado, hebilla circular marmolada y borla central."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_551_01.webp",
+      "title": "Mochila Artesanal en Cordón Coral",
+      "desc": "Mochila tejida en cordón espiralado de color coral con bolsillo frontal semicircular blanco, asa superior y tirantes bicolor."
+    },
+    {
       "src": "./images/galeria/textileria/textileria_new_14.webp",
       "title": "Cartera Tejida Amarilla Multicolor",
       "desc": "Cartera bandolera tejida en cordón de algodón amarillo con solapa multicolor y correa regulable."
@@ -10,87 +70,405 @@
       "title": "Cartera Tejida Coral Multicolor",
       "desc": "Cartera bandolera tejida a mano en cordón de algodón coral con solapa tejida multicolor y broche metálico."
     },
-    "./images/galeria/textileria/textileria_01.webp",
-    "./images/galeria/textileria/textileria_02.webp",
-    "./images/galeria/textileria/textileria_03.webp",
-    "./images/galeria/textileria/textileria_04.webp",
-    "./images/galeria/textileria/textileria_05.webp",
-    "./images/galeria/textileria/textileria_06.webp",
-    "./images/galeria/textileria/textileria_07.webp",
-    "./images/galeria/textileria/textileria_08.webp",
-    "./images/galeria/textileria/textileria_09.webp",
-    "./images/galeria/textileria/textileria_10.webp",
-    "./images/galeria/textileria/textileria_11.webp",
-    "./images/galeria/textileria/textileria_12.webp",
-    "./images/galeria/textileria/textileria_13.webp",
-    "./images/galeria/textileria/textileria_14.webp",
-    "./images/galeria/textileria/textileria_15.webp",
-    "./images/galeria/textileria/textileria_16.webp",
-    "./images/galeria/textileria/textileria_17.webp",
-    "./images/galeria/textileria/textileria_18.webp",
-    "./images/galeria/textileria/textileria_19.webp",
-    "./images/galeria/textileria/textileria_20.webp",
-    "./images/galeria/textileria/textileria_21.webp",
-    "./images/galeria/textileria/textileria_22.webp",
-    "./images/galeria/textileria/textileria_23.webp",
-    "./images/galeria/textileria/textileria_24.webp",
-    "./images/galeria/textileria/textileria_25.webp",
-    "./images/galeria/textileria/textileria_26.webp",
-    "./images/galeria/textileria/textileria_27.webp",
-    "./images/galeria/textileria/textileria_28.webp",
-    "./images/galeria/textileria/textileria_29.webp",
-    "./images/galeria/textileria/textileria_30.webp",
-    "./images/galeria/textileria/textileria_31.webp",
-    "./images/galeria/textileria/textileria_32.webp",
-    "./images/galeria/textileria/textileria_33.webp",
-    "./images/galeria/textileria/textileria_34.webp",
-    "./images/galeria/textileria/textileria_35.webp",
-    "./images/galeria/textileria/textileria_36.webp",
-    "./images/galeria/textileria/textileria_37.webp",
-    "./images/galeria/textileria/textileria_38.webp",
-    "./images/galeria/textileria/textileria_39.webp",
-    "./images/galeria/textileria/textileria_40.webp",
-    "./images/galeria/textileria/textileria_41.webp",
-    "./images/galeria/textileria/textileria_42.webp",
-    "./images/galeria/textileria/textileria_43.webp",
-    "./images/galeria/textileria/textileria_44.webp",
-    "./images/galeria/textileria/textileria_45.webp",
-    "./images/galeria/textileria/textileria_46.webp",
-    "./images/galeria/textileria/textileria_47.webp",
-    "./images/galeria/textileria/textileria_48.webp",
-    "./images/galeria/textileria/textileria_49.webp",
-    "./images/galeria/textileria/textileria_50.webp",
-    "./images/galeria/textileria/textileria_51.webp",
-    "./images/galeria/textileria/textileria_52.webp",
-    "./images/galeria/textileria/textileria_53.webp",
-    "./images/galeria/textileria/textileria_54.webp",
-    "./images/galeria/textileria/textileria_55.webp",
-    "./images/galeria/textileria/textileria_56.webp",
-    "./images/galeria/textileria/textileria_57.webp",
-    "./images/galeria/textileria/textileria_58.webp",
-    "./images/galeria/textileria/textileria_59.webp",
-    "./images/galeria/textileria/textileria_60.webp",
-    "./images/galeria/textileria/textileria_61.webp",
-    "./images/galeria/textileria/textileria_62.webp",
-    "./images/galeria/textileria/textileria_63.webp",
-    "./images/galeria/textileria/textileria_64.webp"
+    {
+      "src": "./images/galeria/textileria/textileria_01.webp",
+      "title": "Cartera Guinda con Boquilla Madera",
+      "desc": "Cartera tejida a mano en tono guinda con marco de madera, broche rojo y cadena metálica dorada."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_02.webp",
+      "title": "Cartera Celeste Tejida Punto Burbuja",
+      "desc": "Bolso artesanal tejido a mano en tono celeste con relieve de esferas y aros metálicos plateados."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_03.webp",
+      "title": "Cartera Beige Tejida Punto Burbuja",
+      "desc": "Bolso tejido a mano en color beige con textura de esferas en relieve y asas circulares doradas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_04.webp",
+      "title": "Bolso Abanico Matizado con Cuentas",
+      "desc": "Cartera tejida a mano en diseño abanico matizado con asas circulares de cuentas marmoleadas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_05.webp",
+      "title": "Cartera Caramelo Matizada con Aro",
+      "desc": "Bolso artesanal tejido en hilo bicolor caramelo con textura en relieve y asas de aro dorado."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_06.webp",
+      "title": "Bandolera Fucsia con Solapa Blanca",
+      "desc": "Cartera tejida en tono fucsia con solapa blanca, broche dorado y correa ancha con diseño andino."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_07.webp",
+      "title": "Bolso Blanco con Franjas Multicolor",
+      "desc": "Bolso de hombro tejido a mano en tono crema con franjas de colores vibrantes y detalle de pompones."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_08.webp",
+      "title": "Bolso Crema con Asas Madera",
+      "desc": "Cartera tejida a mano en tono crema con textura acanalada y resistentes asas circulares de madera."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_09.webp",
+      "title": "Cartera Marfil con Cadena Dorada",
+      "desc": "Cartera tejida en tono marfil con marco de madera natural, broche geométrico y cadena dorada."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_10.webp",
+      "title": "Bolso Azul Matizado Punto Burbuja",
+      "desc": "Cartera tejida a mano en hilo azul y blanco con relieve de esferas y aros metálicos plateados."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_11.webp",
+      "title": "Bolso Crema con Rosas Tejidas",
+      "desc": "Cartera artesanal tejida en tono crema con aplicaciones de rosas en relieve y asas de madera."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_12.webp",
+      "title": "Cartera Magenta con Asa Bambú",
+      "desc": "Bolso tejido a mano en tono magenta con rosas en relieve y elegante asa curva de bambú natural."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_13.webp",
+      "title": "Cartera tejida camel con borla",
+      "desc": "Cartera artesanal tejida a mano en trapillo tono camel, con asa trenzada y dije de corazón con borla."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_14.webp",
+      "title": "Carteras tejidas con broche de madera",
+      "desc": "Trío de carteras tejidas en cordón con marco y broche de madera natural y cadena dorada."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_15.webp",
+      "title": "Bolso rojo tejido con cadena",
+      "desc": "Cartera tejida a mano en trapillo rojo intenso, con solapa, broche metálico y cadena plateada."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_16.webp",
+      "title": "Cartera bicolor fucsia y rosa",
+      "desc": "Bolso tejido a mano en trapillo fucsia y rosa claro, con asa circular gruesa y borla decorativa."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_17.webp",
+      "title": "Dúo de carteras rojas tejidas",
+      "desc": "Colección de carteras tejidas a mano en tonos vino y rojo, con asas de aro metálico y cadena."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_18.webp",
+      "title": "Cartera vino con aros dorados",
+      "desc": "Bolso tejido en tono vino satinado con asas circulares metálicas y dije colgante de corazón y llave."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_19.webp",
+      "title": "Bolso bandolero azul y blanco",
+      "desc": "Cartera bandolera en cordón blanco y azul marino con broche metálico y correa con diseño geométrico."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_20.webp",
+      "title": "Carteras media luna con asas",
+      "desc": "Bolsos tejidos en diseño media luna azul y verde, con asas de bambú y correa rayada ajustable."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_21.webp",
+      "title": "Cartera crudo con asa carey",
+      "desc": "Cartera tejida a mano estilo abanico en tono crudo, con asa circular efecto carey y cadena dorada."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_22.webp",
+      "title": "Bolso rectangular turquesa y blanco",
+      "desc": "Cartera tejida en cordón turquesa con franja blanca central, triple solapa y correa larga a juego."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_23.webp",
+      "title": "Cartera de cordón turquesa bicolor",
+      "desc": "Bolso artesanal en cordón turquesa y blanco con solapa de tres ondas, botón grabado y correa larga."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_24.webp",
+      "title": "Bolsos juveniles tejidos con detalles",
+      "desc": "Dúo de bolso redondo rojo y tote bag rosa tejidos en cordón, decorados con flor en crochet y apliques."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_25.webp",
+      "title": "Cartera Tejida Asa de Cuentas",
+      "desc": "Cartera semicircular tejida en cordón jaspeado celeste con asa circular de cuentas nacaradas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_26.webp",
+      "title": "Portamaceta Tejido Blanco y Negro",
+      "desc": "Cesta colgante tejida en cordón bicolor blanco y negro con caída de flores blancas decorativas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_27.webp",
+      "title": "Cesta Colgante Tejida con Flores",
+      "desc": "Portamaceta artesanal tejido a mano en tonos blanco y negro con tirantes trenzados colgantes."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_28.webp",
+      "title": "Cesta Textil Bicolor en Espiga",
+      "desc": "Bolso portamaceta tejido en patrón espiga blanco y negro ideal para decorar terrazas y balcones."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_29.webp",
+      "title": "Tejido Artesanal Bicolor para Plantas",
+      "desc": "Cesta colgante de cordón trenzado en blanco y negro diseñada para lucir plantas y flores."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_30.webp",
+      "title": "Cesta Tejida Asas de Algodón",
+      "desc": "Cesta cónica tejida en blanco y negro con asas gruesas de algodón blanco anudado y detalle en cuero."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_31.webp",
+      "title": "Bolso Cesta Tejido con Aplique",
+      "desc": "Bolso cesta tejido en diseño zigzag blanco y negro con tirantes trenzados y etiqueta frontal de cuero."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_32.webp",
+      "title": "Portamaceta Colgante de Cordón Trenzado",
+      "desc": "Cesta textil tejida en blanco y negro suspendida con cordón blanco para enredaderas decorativas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_33.webp",
+      "title": "Bandolera Bicolor Arena y Blanco",
+      "desc": "Cartera tejida en cordón bicolor arena y blanco con broche dorado y correa geométrica."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_34.webp",
+      "title": "Cartera Coral con Solapa Jaspeada",
+      "desc": "Cartera bandolera tejida en cordón coral con solapa multicolor, broche dorado y aplique de madera."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_35.webp",
+      "title": "Bandolera Tejida Topo y Crema",
+      "desc": "Cartera estructurada tejida en cordón crema y topo con solapa concéntrica y correa de gamuza camel."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_36.webp",
+      "title": "Cartera Media Luna Tono Tierra",
+      "desc": "Cartera artesanal de cordón enrollado en blanco y marrón claro con cierre dorado y correa étnica."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_37.webp",
+      "title": "Cartera Tejida Coral con Solapa",
+      "desc": "Cartera artesanal tejida en tono coral con solapa circular multicolor y elegante broche metálico dorado."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_38.webp",
+      "title": "Bolso Viajero de Rombos Tejidos",
+      "desc": "Amplio bolso de tela con diseño geométrico en tonos blanco, mostaza y gris, ideal para salidas o viajes."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_39.webp",
+      "title": "Tote Bag Navideña de Renos",
+      "desc": "Bolsa de tocuyo natural estampada en rojo con tiernos renos, árbol navideño, corazón y copos de nieve."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_40.webp",
+      "title": "Cartera en Cuerda Beige Natural",
+      "desc": "Cartera tejida en cuerda de algodón bicolor beige y crema con solapa semicircular y correa de cuero."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_41.webp",
+      "title": "Bolso Tropical de Hojas Vibrantes",
+      "desc": "Bolso artesanal de tela blanca con estampado botánico de hojas verdes y fucsias y correa delgada."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_42.webp",
+      "title": "Bolso Bandolera Estampado Botánico",
+      "desc": "Ligero bolso de tela estampada con hojas tropicales verdes y rosas, perfecto para un look fresco diario."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_43.webp",
+      "title": "Tote Bag Sirena Azul Marino",
+      "desc": "Bolsa tote en tela clara con diseño artístico azul de sirena, corales y peces para uso cotidiano."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_44.webp",
+      "title": "Tote Bag Festiva Fondo Rojo",
+      "desc": "Tote bag de tela natural con recuadro rojo navideño y siluetas blancas de renos, árbol y corazón."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_45.webp",
+      "title": "Colección Textil Moda y Viajes",
+      "desc": "Muestra artesanal de bolsos tejidos para viaje y cestas decorativas de cuerda hechas a mano."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_46.webp",
+      "title": "Colección de Carteras en Cuerda",
+      "desc": "Variedad de carteras tejidas en cuerda de algodón con broches dorados y resistentes asas de cuero."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_47.webp",
+      "title": "Bolsos Viajera Portacelular y Floral",
+      "desc": "Trío de bolsos artesanales en tela y cuerda tejida: modelo viajero, portacelular y diseño floral."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_48.webp",
+      "title": "Portamacetas Colgantes de Cuerda Tejida",
+      "desc": "Portamacetas colgantes tejidos en cuerda de algodón en distintos tamaños para realzar tus plantas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_49.webp",
+      "title": "Cartera marrón en cuerda de algodón",
+      "desc": "Cartera tejida a mano en cuerda de algodón marrón con solapa, broche metálico y cadena dorada."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_50.webp",
+      "title": "Colección otoñal de carteras tejidas",
+      "desc": "Variedad de carteras y porta celular tejidos en cuerda de algodón en tonos verde oliva, azul y negro."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_51.webp",
+      "title": "Cesta organizadora tejida con arcoíris",
+      "desc": "Cesta artesanal de cuerda de algodón celeste con tapa y detalle de arcoíris decorativo en relieve."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_52.webp",
+      "title": "Carteras bicolores en cuerda de algodón",
+      "desc": "Trío de carteras cruzadas tejidas a mano en cuerda de algodón en tonos crema, guinda y fucsia."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_53.webp",
+      "title": "Bolsos artesanales con correa tejida",
+      "desc": "Colección de carteras de cuerda de algodón con broche dorado y correas decorativas en tres colores."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_54.webp",
+      "title": "Porta celular tejido verde oliva",
+      "desc": "Bolso vertical compacto tejido en cuerda de algodón verde oliva con solapa, botón de madera y correa."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_55.webp",
+      "title": "Cartera bandolera marrón con broche",
+      "desc": "Cartera semicircular tejida en cuerda de algodón marrón con solapa, cierre dorado y correa a juego."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_56.webp",
+      "title": "Bolsos tejidos de temporada otoñal",
+      "desc": "Cuatro diseños de carteras y porta celular hechos en cuerda de algodón en tonos oliva, azul y jaspeado."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_57.webp",
+      "title": "Tote bag amarillo con asas trenzadas",
+      "desc": "Amplio bolso tote tejido en cuerda de algodón amarillo pastel con asas trenzadas y borlas decorativas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_58.webp",
+      "title": "Cartera bicolor azul marino y blanco",
+      "desc": "Cartera tejida en cuerda de algodón blanca con solapa azul marino, broche dorado y correa geométrica."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_59.webp",
+      "title": "Bolso playero verde esmeralda tejido",
+      "desc": "Bolso tote de gran capacidad tejido en cuerda de algodón verde jaspeado con detalle de nudo frontal."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_60.webp",
+      "title": "Tote bag rayado azul y blanco",
+      "desc": "Bolso tote artesanal en cuerda de algodón a rayas azul marino y blanco con asas trenzadas y borlas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_61.webp",
+      "title": "Cartera Bandolera Tejida Azul Celeste",
+      "desc": "Cartera bandolera tejida a mano en cordón azul celeste con solapa curva, broche dorado y correa larga."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_62.webp",
+      "title": "Bolso Redondo Tejido Blanco Negro",
+      "desc": "Bolso cilíndrico tejido a mano en trama blanco y negro con detalle frontal en cuero marrón y asas largas."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_63.webp",
+      "title": "Cartera Tejida Bicolor Camel Blanco",
+      "desc": "Cartera de diseño curvo tejida a mano en tonos camel y blanco con broche dorado y correa geométrica."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_64.webp",
+      "title": "Cartera Tejida Negra Solapa Bicolor",
+      "desc": "Cartera bandolera tejida en negro intenso con amplia solapa jaspeada en blanco y negro y broche dorado."
+    }
   ],
   "bijuteria": [
-    "./images/galeria/bijuteria/bijuteria_01.webp",
-    "./images/galeria/bijuteria/bijuteria_02.webp",
-    "./images/galeria/bijuteria/bijuteria_03.webp",
-    "./images/galeria/bijuteria/bijuteria_04.webp",
-    "./images/galeria/bijuteria/bijuteria_05.webp",
-    "./images/galeria/bijuteria/bijuteria_06.webp",
-    "./images/galeria/bijuteria/bijuteria_07.webp",
-    "./images/galeria/bijuteria/bijuteria_08.webp",
-    "./images/galeria/bijuteria/bijuteria_09.webp",
-    "./images/galeria/bijuteria/bijuteria_10.webp",
-    "./images/galeria/bijuteria/bijuteria_11.webp",
-    "./images/galeria/bijuteria/bijuteria_12.webp",
-    "./images/galeria/bijuteria/bijuteria_13.webp"
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_01.webp",
+      "title": "Pulsera Miyuki Geométrica Lila Morada",
+      "desc": "Pulsera tejida en mostacillas miyuki con diseño geométrico en tonos morado, lila, blanco y detalles dorados."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_02.webp",
+      "title": "Trío Pulseras Miyuki Ojo Turco",
+      "desc": "Pulseras tejidas en miyuki con diseños de ojo turco, triángulos en rojo y rosa, y tejido en hilo rojo."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_03.webp",
+      "title": "Pulseras Miyuki Espiga Azul Turquesa",
+      "desc": "Dúo de pulseras tejidas en cuentas miyuki con patrón en espiga en azul marino, turquesa, blanco y dorado."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_04.webp",
+      "title": "Pulseras de Cristales Murano Multicolor",
+      "desc": "Pulseras elásticas de cuentas tipo murano facetadas en tonos verde menta, rojo, crema, negro y blanco."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_05.webp",
+      "title": "Pulseras Miyuki Diseños Geométricos Variados",
+      "desc": "Colección de tres pulseras tejidas en miyuki con ojo turco, patrón espiga azul y triángulos en rosa y rojo."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_06.webp",
+      "title": "Pulseras Miyuki Motivos Religiosos Dorados",
+      "desc": "Pulseras tejidas en miyuki con figuras religiosas de santos y vírgenes y cadena metálica dorada ajustable."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_07.webp",
+      "title": "Aretes y Pulseras Tejidas Miyuki",
+      "desc": "Conjunto de bijutería en miyuki con aretes de mariquita y flores azules junto a pulseras de diseño tejido."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_08.webp",
+      "title": "Pulseras Miyuki Devoción Cadena Dorada",
+      "desc": "Pulseras artesanales en miyuki con figuras de San José, Virgen de Guadalupe y Niño Jesús en cadena dorada."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_09.webp",
+      "title": "Pulseras Miyuki de Virgencitas",
+      "desc": "Pulseras artesanales tejidas en mostacilla miyuki con diseño de virgencita coronada en cuatro colores."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_10.webp",
+      "title": "Pulseras de Murano y Flores",
+      "desc": "Variedad de pulseras en cristal murano con bolitas doradas y diseños juveniles con dijes de flores."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_11.webp",
+      "title": "Pulseras Murano con Dijes Delicados",
+      "desc": "Pulseras artesanales de murano facetado y cuentas con dijes de corazón y flor sobre detalles metálicos."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_12.webp",
+      "title": "Pulseras de Mostacilla y Cuentas",
+      "desc": "Delicadas pulseras de mostacilla en tonos tierra y pastel, ideales para combinar en capas cada día."
+    },
+    {
+      "src": "./images/galeria/bijuteria/bijuteria_13.webp",
+      "title": "Pulseras con Perlas y Dijes",
+      "desc": "Colección de pulseras con perlas, mostacillas coloridas y dijes de cruces, ositos y caritas felices."
+    }
   ],
   "cereria": [
+    {
+      "src": "./images/galeria/cereria/cereria_551_02.webp",
+      "title": "Vela Escultural de Corazones Rosados",
+      "desc": "Vela artesanal de color rosa jaspeado con mecha blanca superior, conformada por tres niveles de corazones en relieve."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_551_01.webp",
+      "title": "Vela Virgen Guadalupe Detalles Dorados",
+      "desc": "Vela artesanal blanca con mecha superior moldeada con la figura de la Virgen de Guadalupe, realzada con resplandor y bordes pintados en tono dorado."
+    },
     {
       "src": "./images/galeria/cereria/cereria_new_05.webp",
       "title": "Vela Sagrada Familia Clásica",
@@ -116,16 +494,83 @@
       "title": "Vela Sagrada Familia Dorada",
       "desc": "Vela devocional de Sagrada Familia en soya y parafina premium con detalles dorados a mano."
     },
-    "./images/galeria/cereria/cereria_01.webp",
-    "./images/galeria/cereria/cereria_02.webp",
-    "./images/galeria/cereria/cereria_03.webp",
-    "./images/galeria/cereria/cereria_04.webp",
-    "./images/galeria/cereria/cereria_05.webp",
-    "./images/galeria/cereria/cereria_06.webp",
-    "./images/galeria/cereria/cereria_07.webp",
-    "./images/galeria/cereria/cereria_08.webp"
+    {
+      "src": "./images/galeria/cereria/cereria_01.webp",
+      "title": "Vela Virgen con el Niño",
+      "desc": "Vela escultórica en soya y parafina premium de tono celeste con la imagen de María y el Niño."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_02.webp",
+      "title": "Vela Virgen de Guadalupe Dorada",
+      "desc": "Vela artesanal de soya y parafina premium con la Virgen de Guadalupe en blanco y detalles dorados."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_03.webp",
+      "title": "Recuerdos en Velas con Cajita",
+      "desc": "Velas de soya y parafina premium de angelitos y virgencita en cajitas de regalo con ventana y lazo."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_04.webp",
+      "title": "Vela Guadalupe en Caja Regalo",
+      "desc": "Vela de soya y parafina premium de la Virgen de Guadalupe con filo dorado en caja con viruta rosa."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_05.webp",
+      "title": "Vela Angelito Pensativo Alas Doradas",
+      "desc": "Vela de soya y parafina premium en forma de angelito con alas doradas sobre viruta en caja de regalo."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_06.webp",
+      "title": "Vela Angelito Orando Alas Doradas",
+      "desc": "Vela en soya y parafina premium de angelito en oración con alas doradas dentro de su caja de regalo."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_07.webp",
+      "title": "Vela Virgen Celeste y Niño",
+      "desc": "Vela artesanal en soya y parafina premium de tono celeste que retrata a María abrazando al Niño Jesús."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_08.webp",
+      "title": "Vela Escultural Torre de Corazones",
+      "desc": "Vela artesanal de soya y parafina premium con diseño apilado de corazones en relieve y acabado moteado."
+    }
   ],
   "jabones_3d": [
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_551_07.webp",
+      "title": "Colección Muñecos y Muñecas Amigurumi",
+      "desc": "Colección de figuras tejidas a crochet en 3D que reúne una conejita rosa, una Virgen de Guadalupe, un payaso multicolor con globos y una muñeca rubia de vestido rosado."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_551_06.webp",
+      "title": "Colección Jabones Angelitos en Oración",
+      "desc": "Serie de cuatro jabones artesanales en 3D con silueta de angelitos orando en colores verde menta y beige suave sobre fondo decorativo con pétalos rojos."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_551_05.webp",
+      "title": "Jabones Angelitos Orando Pastel",
+      "desc": "Cuatro jabones artesanales en 3D con forma de angelitos en posición de oración, elaborados en tonos verde menta y durazno pastel."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_551_04.webp",
+      "title": "Jabón Osito Verde con Moño",
+      "desc": "Jabón artesanal en 3D de color verde menta con la figura de un osito sentado decorado con un moño en el cuello."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_551_03.webp",
+      "title": "Set Osito Apego y Sonajero",
+      "desc": "Set artesanal para bebé tejido a crochet en tono crema que incluye una manta de apego con cabecita de oso y un sonajero con aro de madera y moño amarillo."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_551_02.webp",
+      "title": "Muñeco Payaso Amigurumi con Globos",
+      "desc": "Muñeco de payaso tejido a crochet con cabello multicolor rizado, corbatín rojo, pantalón coral con botones de caritas y globos tejidos alrededor."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_551_01.webp",
+      "title": "Figuras Religiosas y Tulipanes Tejidos",
+      "desc": "Conjunto artesanal tejido a crochet con figuras de la Virgen de Guadalupe y una santa con aureola dorada, acompañadas de una maceta con tulipanes de colores."
+    },
     {
       "src": "./images/galeria/jabones_3d/jabones_3d_new_09.webp",
       "title": "Santa Rosa de Lima Tejida 3D",
@@ -146,14 +591,43 @@
       "title": "Jabón Artesanal Ángel Sentado",
       "desc": "Jabón artesanal de glicerina en forma de ángel sentado con aromas naturales."
     },
-    "./images/galeria/jabones_3d/jabones_3d_01.webp",
-    "./images/galeria/jabones_3d/jabones_3d_02.webp",
-    "./images/galeria/jabones_3d/jabones_3d_03.webp",
-    "./images/galeria/jabones_3d/jabones_3d_04.webp",
-    "./images/galeria/jabones_3d/jabones_3d_05.webp",
-    "./images/galeria/jabones_3d/jabones_3d_06.webp"
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_01.webp",
+      "title": "Jabones de Glicerina Angelitos",
+      "desc": "Tiernos angelitos artesanales de glicerina en tono marfil con finos detalles en relieve, ideales para recuerdos."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_02.webp",
+      "title": "Muñeca Conejita Tejida en Crochet",
+      "desc": "Figura artesanal tejida a crochet en 3D de conejita blanca con vestido y zapatitos rosas hechos a mano."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_03.webp",
+      "title": "Jabón de Glicerina Tulipán Verde",
+      "desc": "Jabón artesanal de glicerina en forma de tulipán verde sobre varilla, con delicados bordes dorados."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_04.webp",
+      "title": "Jabón Rosa Menta con Filos Dorados",
+      "desc": "Jabón de glicerina artesanal esculpido como rosa verde menta con pétalos delineados en tono dorado."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_05.webp",
+      "title": "Jabón Corazón Manos Entrelazadas",
+      "desc": "Jabón artesanal de glicerina en forma de corazón verde menta con relieve de manos y detalle de anillo dorado."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_06.webp",
+      "title": "Jabón Corazón en Caja Regalo",
+      "desc": "Jabón de glicerina artesanal en forma de corazón con manos en relieve, presentado en estuche transparente."
+    }
   ],
   "hogar": [
+    {
+      "src": "./images/galeria/hogar/hogar_551_01.webp",
+      "title": "Set Individual y Posavasos Rojos",
+      "desc": "Juego de mesa tejido en espiral roja con detalle de hilo dorado compuesto por un individual circular grande y cinco posavasos rematados con cuentas de madera y borlas."
+    },
     {
       "src": "./images/galeria/hogar/hogar_new_12.webp",
       "title": "Corona Navideña Muñeco de Nieve",
@@ -169,37 +643,165 @@
       "title": "Maceta con Tulipanes Tejidos",
       "desc": "Arreglo decorativo para el hogar con tulipanes multicolores tejidos a crochet en maceta de algodón."
     },
-    "./images/galeria/hogar/hogar_01.webp",
-    "./images/galeria/hogar/hogar_02.webp",
-    "./images/galeria/hogar/hogar_03.webp",
-    "./images/galeria/hogar/hogar_04.webp",
-    "./images/galeria/hogar/hogar_05.webp",
-    "./images/galeria/hogar/hogar_06.webp",
-    "./images/galeria/hogar/hogar_07.webp",
-    "./images/galeria/hogar/hogar_08.webp",
-    "./images/galeria/hogar/hogar_09.webp",
-    "./images/galeria/hogar/hogar_10.webp",
-    "./images/galeria/hogar/hogar_11.webp",
-    "./images/galeria/hogar/hogar_12.webp",
-    "./images/galeria/hogar/hogar_13.webp",
-    "./images/galeria/hogar/hogar_14.webp",
-    "./images/galeria/hogar/hogar_15.webp",
-    "./images/galeria/hogar/hogar_16.webp",
-    "./images/galeria/hogar/hogar_17.webp",
-    "./images/galeria/hogar/hogar_18.webp",
-    "./images/galeria/hogar/hogar_19.webp",
-    "./images/galeria/hogar/hogar_20.webp",
-    "./images/galeria/hogar/hogar_21.webp",
-    "./images/galeria/hogar/hogar_22.webp",
-    "./images/galeria/hogar/hogar_23.webp",
-    "./images/galeria/hogar/hogar_24.webp",
-    "./images/galeria/hogar/hogar_25.webp",
-    "./images/galeria/hogar/hogar_26.webp",
-    "./images/galeria/hogar/hogar_27.webp",
-    "./images/galeria/hogar/hogar_28.webp",
-    "./images/galeria/hogar/hogar_29.webp",
-    "./images/galeria/jabones_3d/jabones_3d_07.webp",
-    "./images/galeria/jabones_3d/jabones_3d_08.webp",
-    "./images/galeria/jabones_3d/jabones_3d_09.webp"
+    {
+      "src": "./images/galeria/hogar/hogar_01.webp",
+      "title": "Set Individuales y Posavasos Verde",
+      "desc": "Juego de individuales y posavasos circulares tejidos en cordón verde con hilos dorados y borlas decorativas."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_02.webp",
+      "title": "Set Circular Rojo con Posavasos",
+      "desc": "Individual redondo y cinco posavasos tejidos en espiral roja con vetas doradas, cuenta de madera y borla."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_03.webp",
+      "title": "Individual y Posavasos Espiral Roja",
+      "desc": "Conjunto artesanal de individual amplio y cinco posavasos rojos con diseño espiral dorado y borlas."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_04.webp",
+      "title": "Set Individual y Posavasos Esmeralda",
+      "desc": "Individual circular y cinco posavasos en cordón verde esmeralda con espiral dorada, cuenta de madera y borla."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_05.webp",
+      "title": "Mesa Vestida con Individuales Rojos",
+      "desc": "Individuales y posavasos redondos tejidos en cordón rojo con acentos dorados y borlas que realzan tu mesa."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_06.webp",
+      "title": "Bolso Tejido Verde Esmeralda",
+      "desc": "Bolso artesanal tejido en cordón verde jaspeado con asas largas y cierre frontal de aro con borla decorativa."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_07.webp",
+      "title": "Duendes Colgantes en Macramé Rosa",
+      "desc": "Par de adornos colgantes de duendes en macramé con gorro palo rosa, nariz de madera y barba esponjosa."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_08.webp",
+      "title": "Bolso Calado en Cordón Coral",
+      "desc": "Bolso artesanal de cordón coral con diseño de aros entrelazados, forro interior rosa, hebilla carey y borla."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_09.webp",
+      "title": "Cartera Circular Rosa con Perlas",
+      "desc": "Cartera redonda tejida en cordón rosa pastel, decorada con aplicación de perlas, lazo delicado y asa larga."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_10.webp",
+      "title": "Cartera Circular Conejita Rosa Pastel",
+      "desc": "Cartera redonda artesanal en cordón rosa pastel con aplique brillante de conejita y correa larga para hombro."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_11.webp",
+      "title": "Bolso Rayado Terracota y Crema",
+      "desc": "Bolso amplio tejido en cordón a rayas terracota y crema, con asas resistentes y borla decorativa frontal."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_12.webp",
+      "title": "Cartera Espiral Bicolor en Cordón",
+      "desc": "Cartera circular de cordón tejido en espiral bicolor rosa y terracota con correa marrón y herrajes dorados."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_13.webp",
+      "title": "Bolso Lila con Asa Arcoíris",
+      "desc": "Mini bolso tejido en cordón lila con asas arcoíris terminadas en borlas celestes y corazón rojo frontal."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_14.webp",
+      "title": "Canasta Tejida Pastel con Corazones",
+      "desc": "Bolso tipo canasta tejido en cordón tricolor pastel con asas dobles y aplicación frontal de corazones rosados."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_15.webp",
+      "title": "Mochila Espiral Terracota y Blanco",
+      "desc": "Mochila artesanal tejida en espiral de cordón terracota con bolsillo frontal blanco con cierre y asas bicolores."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_16.webp",
+      "title": "Cartera Sobre Negra Cadena Dorada",
+      "desc": "Elegante cartera tipo sobre tejida en cordón negro con solapa semicircular, broche metálico y cadena dorada."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_17.webp",
+      "title": "Bolso Tricolor Gris Blanco Azul",
+      "desc": "Amplio bolso artesanal en cordón tejido tricolor gris, blanco y azul marino con cierre central y borla azul."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_18.webp",
+      "title": "Canasta Playera Verde en Cuerda",
+      "desc": "Canasta artesanal tejida en cuerda verde con nudo decorativo y asas amplias, ideal para playa o salidas."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_19.webp",
+      "title": "Tapete Redondo Infantil Rosa Minnie",
+      "desc": "Tapete artesanal tejido en espiral fucsia con diseño central de Minnie y círculos decorativos para dormitorio."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_20.webp",
+      "title": "Cesta Organizadora Celeste con Arcoíris",
+      "desc": "Cesta tejida en cuerda celeste con tapa beige, nudo superior y aplicación de arcoíris con flecos blancos."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_21.webp",
+      "title": "Set Individual y Posavasos Navideños",
+      "desc": "Juego de individual redondo y cuatro posavasos tejidos en rojo y verde con borlas, cuentas y lazo de yute."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_22.webp",
+      "title": "Tapete Circular Tejido Blanco Negro",
+      "desc": "Tapete artesanal en espiral blanco y negro con escudo central de Alianza Lima y borde de círculos tejidos."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_23.webp",
+      "title": "Tapete Redondo Celeste Sporting Cristal",
+      "desc": "Centro de mesa o tapete tejido en espiral celeste y blanco con emblema de Sporting Cristal al centro."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_24.webp",
+      "title": "Cartera Portacelular Negra en Cuerda",
+      "desc": "Bolso portacelular vertical tejido en cuerda negra con solapa curva, placa dorada y correa larga ajustable."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_25.webp",
+      "title": "Portacelular Tejido Bicolor Vino Blanco",
+      "desc": "Bolso portacelular artesanal en cuerda jaspeada vino y blanco con solapa redondeada y correa ajustable."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_26.webp",
+      "title": "Tote Bag Pintado Sirena Azul",
+      "desc": "Bolso tote de lienzo natural pintado a mano con silueta de sirena, corales y peces en azul intenso."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_27.webp",
+      "title": "Cartera Redonda Roja Diseño Minnie",
+      "desc": "Mini cartera circular tejida en cuerda roja con asa trenzada y aplicación frontal bordada de Minnie."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_28.webp",
+      "title": "Set de Mesa Blanco Dorado",
+      "desc": "Juego de mesa tejido en cuerda crema con hilos dorados que incluye individual, bandeja redonda y posavasos."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_29.webp",
+      "title": "Bolso Tejido Rayas Azul Blanco",
+      "desc": "Canasta bolso tejida a rayas azul marino y blanco con asas trenzadas, borlas anudadas y etiqueta de cuero."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_07.webp",
+      "title": "Alhajero Corazón de Cerámica Pintada",
+      "desc": "Alhajero decorativo de cerámica pintada en gris metálico con diseño acanalado y corazón dorado al centro."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_08.webp",
+      "title": "Ángel Decorativo en Cerámica Dorada",
+      "desc": "Escultura de ángel arrodillado con corona floral y manos en el pecho, pintada a mano en acabado bronce envejecido."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_09.webp",
+      "title": "Dúo de Hipopótamos de Cerámica",
+      "desc": "Par de hipopótamos de cerámica pintada en tonos gris y rosa, ideales para decorar repisas o muebles."
+    }
   ]
 }
