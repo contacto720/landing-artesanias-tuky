@@ -1,0 +1,103 @@
+{
+  "brand": "Artesanías Tuky",
+  "website": "https://artesaniastuky-pe.web.app",
+  "whatsapp": "+51 951 407 435",
+  "email": "artesaniastuky.pe@gmail.com",
+  "categories": [
+    {
+      "id": "textileria",
+      "name": "Textilería & Carteras",
+      "count": 64,
+      "priceFrom": "S/ 55 - S/ 85",
+      "sku": "TUKY-TEX-01",
+      "status": "Generado · revisión pendiente",
+      "flyers": [
+        "01-WhatsApp/textileria/TUKY-TEX-01/Flyer_Carrusel TUKY-TEX-01 1.png",
+        "01-WhatsApp/textileria/TUKY-TEX-01/Flyer_Carrusel TUKY-TEX-01 2.png",
+        "01-WhatsApp/textileria/TUKY-TEX-01/Flyer_Carrusel TUKY-TEX-01 3.png"
+      ],
+      "preview": "01-WhatsApp/textileria/TUKY-TEX-01/Vista previa TUKY-TEX-01.png",
+      "storytelling": [
+        "Una pieza que te acompaña",
+        "Tejido y pintura a mano",
+        "Carteras desde S/ 85 · Bolsas desde S/ 55"
+      ]
+    },
+    {
+      "id": "hogar",
+      "name": "Artículos para el Hogar & Cerámica",
+      "count": 32,
+      "priceFrom": "S/ 48 - S/ 50",
+      "sku": "TUKY-HOG-01",
+      "status": "Generado · revisión pendiente",
+      "flyers": [
+        "01-WhatsApp/hogar/TUKY-HOG-01/Flyer_Carrusel TUKY-HOG-01 1.png",
+        "01-WhatsApp/hogar/TUKY-HOG-01/Flyer_Carrusel TUKY-HOG-01 2.png",
+        "01-WhatsApp/hogar/TUKY-HOG-01/Flyer_Carrusel TUKY-HOG-01 3.png"
+      ],
+      "preview": "01-WhatsApp/hogar/TUKY-HOG-01/Vista previa TUKY-HOG-01.png",
+      "storytelling": [
+        "Haz de tu casa un lugar tuyo",
+        "Macramé y detalles artesanales",
+        "Macramé desde S/ 50 · Consulta cerámica"
+      ]
+    },
+    {
+      "id": "bijuteria",
+      "name": "Bijutería Fina",
+      "count": 13,
+      "priceFrom": "S/ 48 - S/ 75",
+      "sku": "TUKY-BIJ-01",
+      "status": "Generado · revisión pendiente",
+      "flyers": [
+        "01-WhatsApp/bijuteria/TUKY-BIJ-01/Flyer_Carrusel TUKY-BIJ-01 1.png",
+        "01-WhatsApp/bijuteria/TUKY-BIJ-01/Flyer_Carrusel TUKY-BIJ-01 2.png",
+        "01-WhatsApp/bijuteria/TUKY-BIJ-01/Flyer_Carrusel TUKY-BIJ-01 3.png"
+      ],
+      "preview": "01-WhatsApp/bijuteria/TUKY-BIJ-01/Vista previa TUKY-BIJ-01.png",
+      "storytelling": [
+        "Pequeños detalles, gran personalidad",
+        "Murano y piedras naturales",
+        "Pulseras desde S/ 48 · Collares desde S/ 75"
+      ]
+    },
+    {
+      "id": "cereria",
+      "name": "Cerería Artística (Soya y Parafina Premium)",
+      "count": 8,
+      "priceFrom": "S/ 40",
+      "sku": "TUKY-CER-01",
+      "status": "Generado · revisión pendiente",
+      "flyers": [
+        "01-WhatsApp/cereria/TUKY-CER-01/Flyer_Carrusel TUKY-CER-01 1.png",
+        "01-WhatsApp/cereria/TUKY-CER-01/Flyer_Carrusel TUKY-CER-01 2.png",
+        "01-WhatsApp/cereria/TUKY-CER-01/Flyer_Carrusel TUKY-CER-01 3.png"
+      ],
+      "preview": "01-WhatsApp/cereria/TUKY-CER-01/Vista previa TUKY-CER-01.png",
+      "storytelling": [
+        "Una luz para un momento especial",
+        "Velas religiosas y decorativas",
+        "Desde S/ 40"
+      ]
+    },
+    {
+      "id": "jabones_3d",
+      "name": "Jabones de Glicerina & Llaveros 3D",
+      "count": 6,
+      "priceFrom": "S/ 25 - S/ 32",
+      "sku": "TUKY-JAB-01",
+      "status": "Generado · revisión pendiente",
+      "flyers": [
+        "01-WhatsApp/jabones_3d/TUKY-JAB-01/Flyer_Carrusel TUKY-JAB-01 1.png",
+        "01-WhatsApp/jabones_3d/TUKY-JAB-01/Flyer_Carrusel TUKY-JAB-01 2.png",
+        "01-WhatsApp/jabones_3d/TUKY-JAB-01/Flyer_Carrusel TUKY-JAB-01 3.png"
+      ],
+      "preview": "01-WhatsApp/jabones_3d/TUKY-JAB-01/Vista previa TUKY-JAB-01.png",
+      "storytelling": [
+        "Un detalle que alegra el día",
+        "Glicerina artesanal y crochet",
+        "Jabones desde S/ 32 · Llaveros desde S/ 25"
+      ]
+    }
+  ]
+}

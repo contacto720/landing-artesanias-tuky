@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://artesaniastuky.web.app/sitemap.xml
+Sitemap: https://artesaniastuky-pe.web.app/sitemap.xml
+

@@ -53,16 +53,16 @@ export const CONFIG = {
       title: 'Velas de motivos religiosos y decorativos',
       price: 'Desde S/ 40',
       image: './images/fotostudio/ejemplo_cereria.webp',
-      desc: 'Velas esculpidas con imágenes de santos, cirios ceremoniales y figuras decorativas elaboradas con cera artesanal.',
-      details: 'Cera fina de quemado limpio · Acabado artesanal · Pedidos para recuerdos.'
+      desc: 'Velas esculpidas con imágenes de santos, cirios ceremoniales y figuras decorativas elaboradas en soya y parafina premium.',
+      details: 'Soya y parafina premium · Quemado limpio · Pedidos para recuerdos.'
     },
     'jabones-artesanales': {
       category: 'Jabonería Natural',
       title: 'Jabones Artesanales',
       price: 'Desde S/ 32',
       image: './images/fotostudio/ejemplo_jabones_3d.webp',
-      desc: 'Jabones elaborados a mano con extractos botánicos y aromas naturales para el cuidado diario o regalo.',
-      details: 'Base vegetal · Aromas naturales · Presentación lista para regalo.'
+      desc: 'Jabones artesanales de glicerina elaborados a mano con aromas naturales para el cuidado diario o regalo.',
+      details: 'Glicerina artesanal · Aromas naturales · Presentación lista para regalo.'
     },
     'llaveros-3d': {
       category: 'Manualidades 3D',

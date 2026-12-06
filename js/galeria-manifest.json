@@ -1,0 +1,205 @@
+{
+  "textileria": [
+    {
+      "src": "./images/galeria/textileria/textileria_new_14.webp",
+      "title": "Cartera Tejida Amarilla Multicolor",
+      "desc": "Cartera bandolera tejida en cordón de algodón amarillo con solapa multicolor y correa regulable."
+    },
+    {
+      "src": "./images/galeria/textileria/textileria_new_13.webp",
+      "title": "Cartera Tejida Coral Multicolor",
+      "desc": "Cartera bandolera tejida a mano en cordón de algodón coral con solapa tejida multicolor y broche metálico."
+    },
+    "./images/galeria/textileria/textileria_01.webp",
+    "./images/galeria/textileria/textileria_02.webp",
+    "./images/galeria/textileria/textileria_03.webp",
+    "./images/galeria/textileria/textileria_04.webp",
+    "./images/galeria/textileria/textileria_05.webp",
+    "./images/galeria/textileria/textileria_06.webp",
+    "./images/galeria/textileria/textileria_07.webp",
+    "./images/galeria/textileria/textileria_08.webp",
+    "./images/galeria/textileria/textileria_09.webp",
+    "./images/galeria/textileria/textileria_10.webp",
+    "./images/galeria/textileria/textileria_11.webp",
+    "./images/galeria/textileria/textileria_12.webp",
+    "./images/galeria/textileria/textileria_13.webp",
+    "./images/galeria/textileria/textileria_14.webp",
+    "./images/galeria/textileria/textileria_15.webp",
+    "./images/galeria/textileria/textileria_16.webp",
+    "./images/galeria/textileria/textileria_17.webp",
+    "./images/galeria/textileria/textileria_18.webp",
+    "./images/galeria/textileria/textileria_19.webp",
+    "./images/galeria/textileria/textileria_20.webp",
+    "./images/galeria/textileria/textileria_21.webp",
+    "./images/galeria/textileria/textileria_22.webp",
+    "./images/galeria/textileria/textileria_23.webp",
+    "./images/galeria/textileria/textileria_24.webp",
+    "./images/galeria/textileria/textileria_25.webp",
+    "./images/galeria/textileria/textileria_26.webp",
+    "./images/galeria/textileria/textileria_27.webp",
+    "./images/galeria/textileria/textileria_28.webp",
+    "./images/galeria/textileria/textileria_29.webp",
+    "./images/galeria/textileria/textileria_30.webp",
+    "./images/galeria/textileria/textileria_31.webp",
+    "./images/galeria/textileria/textileria_32.webp",
+    "./images/galeria/textileria/textileria_33.webp",
+    "./images/galeria/textileria/textileria_34.webp",
+    "./images/galeria/textileria/textileria_35.webp",
+    "./images/galeria/textileria/textileria_36.webp",
+    "./images/galeria/textileria/textileria_37.webp",
+    "./images/galeria/textileria/textileria_38.webp",
+    "./images/galeria/textileria/textileria_39.webp",
+    "./images/galeria/textileria/textileria_40.webp",
+    "./images/galeria/textileria/textileria_41.webp",
+    "./images/galeria/textileria/textileria_42.webp",
+    "./images/galeria/textileria/textileria_43.webp",
+    "./images/galeria/textileria/textileria_44.webp",
+    "./images/galeria/textileria/textileria_45.webp",
+    "./images/galeria/textileria/textileria_46.webp",
+    "./images/galeria/textileria/textileria_47.webp",
+    "./images/galeria/textileria/textileria_48.webp",
+    "./images/galeria/textileria/textileria_49.webp",
+    "./images/galeria/textileria/textileria_50.webp",
+    "./images/galeria/textileria/textileria_51.webp",
+    "./images/galeria/textileria/textileria_52.webp",
+    "./images/galeria/textileria/textileria_53.webp",
+    "./images/galeria/textileria/textileria_54.webp",
+    "./images/galeria/textileria/textileria_55.webp",
+    "./images/galeria/textileria/textileria_56.webp",
+    "./images/galeria/textileria/textileria_57.webp",
+    "./images/galeria/textileria/textileria_58.webp",
+    "./images/galeria/textileria/textileria_59.webp",
+    "./images/galeria/textileria/textileria_60.webp",
+    "./images/galeria/textileria/textileria_61.webp",
+    "./images/galeria/textileria/textileria_62.webp",
+    "./images/galeria/textileria/textileria_63.webp",
+    "./images/galeria/textileria/textileria_64.webp"
+  ],
+  "bijuteria": [
+    "./images/galeria/bijuteria/bijuteria_01.webp",
+    "./images/galeria/bijuteria/bijuteria_02.webp",
+    "./images/galeria/bijuteria/bijuteria_03.webp",
+    "./images/galeria/bijuteria/bijuteria_04.webp",
+    "./images/galeria/bijuteria/bijuteria_05.webp",
+    "./images/galeria/bijuteria/bijuteria_06.webp",
+    "./images/galeria/bijuteria/bijuteria_07.webp",
+    "./images/galeria/bijuteria/bijuteria_08.webp",
+    "./images/galeria/bijuteria/bijuteria_09.webp",
+    "./images/galeria/bijuteria/bijuteria_10.webp",
+    "./images/galeria/bijuteria/bijuteria_11.webp",
+    "./images/galeria/bijuteria/bijuteria_12.webp",
+    "./images/galeria/bijuteria/bijuteria_13.webp"
+  ],
+  "cereria": [
+    {
+      "src": "./images/galeria/cereria/cereria_new_05.webp",
+      "title": "Vela Sagrada Familia Clásica",
+      "desc": "Vela devocional de Sagrada Familia con acabados dorados, ideal para recuerdos y altares."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_new_04.webp",
+      "title": "Vela Virgen con Niño Azul Pastel",
+      "desc": "Vela esculpida de la Virgen María con el Niño Jesús en tono azul pastel, soya y parafina premium."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_new_03.webp",
+      "title": "Vela Virgen de Guadalupe Dorada",
+      "desc": "Vela artística de la Virgen de Guadalupe en soya y parafina premium con resplandor dorado."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_new_02.webp",
+      "title": "Figura Ángel Blanco en Oración",
+      "desc": "Figura devocional de ángel en oración elaborada en soya y parafina premium."
+    },
+    {
+      "src": "./images/galeria/cereria/cereria_new_01.webp",
+      "title": "Vela Sagrada Familia Dorada",
+      "desc": "Vela devocional de Sagrada Familia en soya y parafina premium con detalles dorados a mano."
+    },
+    "./images/galeria/cereria/cereria_01.webp",
+    "./images/galeria/cereria/cereria_02.webp",
+    "./images/galeria/cereria/cereria_03.webp",
+    "./images/galeria/cereria/cereria_04.webp",
+    "./images/galeria/cereria/cereria_05.webp",
+    "./images/galeria/cereria/cereria_06.webp",
+    "./images/galeria/cereria/cereria_07.webp",
+    "./images/galeria/cereria/cereria_08.webp"
+  ],
+  "jabones_3d": [
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_new_09.webp",
+      "title": "Santa Rosa de Lima Tejida 3D",
+      "desc": "Amigurumi artesanal de Santa Rosa de Lima tejido a crochet con corona de rosas y cruz."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_new_08.webp",
+      "title": "Virgen Tejida a Crochet 3D",
+      "desc": "Figura religiosa tejida a mano punto por punto en hilo de algodón con aureola dorada."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_new_07.webp",
+      "title": "Jabón Artesanal Ángel Arrodillado",
+      "desc": "Jabón artesanal de glicerina en forma de ángel en oración para regalos y recuerdos."
+    },
+    {
+      "src": "./images/galeria/jabones_3d/jabones_3d_new_06.webp",
+      "title": "Jabón Artesanal Ángel Sentado",
+      "desc": "Jabón artesanal de glicerina en forma de ángel sentado con aromas naturales."
+    },
+    "./images/galeria/jabones_3d/jabones_3d_01.webp",
+    "./images/galeria/jabones_3d/jabones_3d_02.webp",
+    "./images/galeria/jabones_3d/jabones_3d_03.webp",
+    "./images/galeria/jabones_3d/jabones_3d_04.webp",
+    "./images/galeria/jabones_3d/jabones_3d_05.webp",
+    "./images/galeria/jabones_3d/jabones_3d_06.webp"
+  ],
+  "hogar": [
+    {
+      "src": "./images/galeria/hogar/hogar_new_12.webp",
+      "title": "Corona Navideña Muñeco de Nieve",
+      "desc": "Corona decorativa en cordón de algodón blanco con muñeco de nieve y detalles festivos."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_new_11.webp",
+      "title": "Corona Navideña Tejida con Duende",
+      "desc": "Corona artesanal tejida en cordón de algodón blanco decorada con duende y lazo dorado."
+    },
+    {
+      "src": "./images/galeria/hogar/hogar_new_10.webp",
+      "title": "Maceta con Tulipanes Tejidos",
+      "desc": "Arreglo decorativo para el hogar con tulipanes multicolores tejidos a crochet en maceta de algodón."
+    },
+    "./images/galeria/hogar/hogar_01.webp",
+    "./images/galeria/hogar/hogar_02.webp",
+    "./images/galeria/hogar/hogar_03.webp",
+    "./images/galeria/hogar/hogar_04.webp",
+    "./images/galeria/hogar/hogar_05.webp",
+    "./images/galeria/hogar/hogar_06.webp",
+    "./images/galeria/hogar/hogar_07.webp",
+    "./images/galeria/hogar/hogar_08.webp",
+    "./images/galeria/hogar/hogar_09.webp",
+    "./images/galeria/hogar/hogar_10.webp",
+    "./images/galeria/hogar/hogar_11.webp",
+    "./images/galeria/hogar/hogar_12.webp",
+    "./images/galeria/hogar/hogar_13.webp",
+    "./images/galeria/hogar/hogar_14.webp",
+    "./images/galeria/hogar/hogar_15.webp",
+    "./images/galeria/hogar/hogar_16.webp",
+    "./images/galeria/hogar/hogar_17.webp",
+    "./images/galeria/hogar/hogar_18.webp",
+    "./images/galeria/hogar/hogar_19.webp",
+    "./images/galeria/hogar/hogar_20.webp",
+    "./images/galeria/hogar/hogar_21.webp",
+    "./images/galeria/hogar/hogar_22.webp",
+    "./images/galeria/hogar/hogar_23.webp",
+    "./images/galeria/hogar/hogar_24.webp",
+    "./images/galeria/hogar/hogar_25.webp",
+    "./images/galeria/hogar/hogar_26.webp",
+    "./images/galeria/hogar/hogar_27.webp",
+    "./images/galeria/hogar/hogar_28.webp",
+    "./images/galeria/hogar/hogar_29.webp",
+    "./images/galeria/jabones_3d/jabones_3d_07.webp",
+    "./images/galeria/jabones_3d/jabones_3d_08.webp",
+    "./images/galeria/jabones_3d/jabones_3d_09.webp"
+  ]
+}

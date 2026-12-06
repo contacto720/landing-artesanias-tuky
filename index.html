@@ -5,11 +5,14 @@
   <meta name="description" content="Artesanías Tuky por Carla Vega Lomparte. Carteras tejidas a mano, bijutería con miyuki y cuarzos, cerería religiosa y jabones artesanales. Envíos a todo el Perú.">
   <meta name="keywords" content="Artesanías Tuky, carteras tejidas a mano, macramé, bijutería miyuki, velas de santos, jabones artesanales, Perú, Carla Vega Lomparte">
   <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="NbUU0djITmhStdRYVtyK5LHspQ1qDzKZCtQzpJdU8No">
   <link rel="icon" type="image/jpeg" href="./images/logo-tuky.webp">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://artesaniastuky-pe.web.app/">
+  <link rel="canonical" href="https://artesaniastuky-pe.web.app/">
   <meta property="og:title" content="Artesanías Tuky — Piezas únicas hechas a mano">
   <meta property="og:description" content="Textilería, bijutería fina, cerería devocional y jabones artesanales hechos a mano en Perú. Pedidos directos por WhatsApp.">
-  <meta property="og:image" content="./images/fotostudio/hero_tuky.webp">
+  <meta property="og:image" content="https://artesaniastuky-pe.web.app/images/fotostudio/hero_tuky.webp">
   <meta property="og:locale" content="es_PE">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
@@ -150,6 +153,8 @@ globalThis.tailwind.config = {
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=PT+Mono&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
@@ -174,7 +179,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       background-repeat: repeat;
       background-size: 380px auto;
     }
+      .material-symbols-outlined { opacity: 0; transition: opacity 120ms ease-in; }
+    .icons-ready .material-symbols-outlined { opacity: 1; }
   </style>
+  <link rel="stylesheet" href="./css/cube-shield.css">
+  <link rel="stylesheet" href="./css/cookies.css">
+  <script>
+    (function () {
+      function showIcons() { document.documentElement.classList.add('icons-ready'); }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(showIcons);
+      }
+      setTimeout(showIcons, 1200);
+    })();
+  </script>
 </head>
 <body class="bg-light-surface bg-craft-pattern text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
@@ -338,15 +356,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Tejida a mano en tejido de punto con cordón de algodón resistente para uso diario.</p>
             </div>
             <footer class="flex flex-wrap items-center gap-gutter-sm">
-              <button type="button" onclick="openQuickView(&#39;cartera-tejida&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-                <span data-design-text-token="label-lg">Vista rápida</span>
-              </button>
+              <a href="./catalogo.html?cat=textileria" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span><span data-design-text-token="label-lg">Ver más</span></a>
               <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20la%20Cartera%20Tejida%20en%20Algod%C3%B3n%20(Desde%20S%2F%2085)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
                 <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Pedir</span>
               </a>
-            </footer>
+      <div class="max-w-7xl mx-auto mt-3 flex justify-center md:justify-end"><button type="button" onclick="window.openCookieSettings && window.openCookieSettings()" class="inline-flex items-center gap-1.5 font-body text-xs hover:underline opacity-90 cursor-pointer">Preferencias de cookies</button></div>
+  </footer>
           </div>
         </article>
 
@@ -365,10 +381,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Lienzo de algodón grueso ilustrado lavables.</p>
             </div>
             <footer class="flex flex-wrap items-center gap-gutter-sm">
-              <button type="button" onclick="openQuickView(&#39;bolsa-pintada&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-                <span data-design-text-token="label-lg">Vista rápida</span>
-              </button>
+              <a href="./catalogo.html?cat=textileria" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span><span data-design-text-token="label-lg">Ver más</span></a>
               <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20la%20Bolsa%20de%20Tela%20Pintada%20a%20Mano%20(Desde%20S%2F%2055)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
                 <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Pedir</span>
@@ -392,10 +405,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Variedad de articulos para el hogar en algodón y macramé</p>
             </div>
             <footer class="flex flex-wrap items-center gap-gutter-sm">
-              <button type="button" onclick="openQuickView(&#39;porta-macetero&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-                <span data-design-text-token="label-lg">Vista rápida</span>
-              </button>
+              <a href="./catalogo.html?cat=hogar" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span><span data-design-text-token="label-lg">Ver más</span></a>
               <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20el%20Porta%20Macetero%20en%20Macram%C3%A9%20(Desde%20S%2F%2050)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
                 <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Pedir</span>
@@ -407,7 +417,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <!-- Item 4 -->
         <article data-category="bijuteria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
           <div class="sm:col-span-5 bg-light-surface-container-low">
-            <img src="./images/fotostudio/ejemplo_bijuteria.webp" alt="Pulsera Miyuki y Cuarzo Rosa" class="w-full h-full min-h-56 object-cover">
+            <img src="./images/fotostudio/prod_angel_ceramica.webp" alt="Ángel de Cerámica Pintado a Mano" class="w-full h-full min-h-56 object-cover">
           </div>
           <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
             <div>
@@ -419,10 +429,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Adornos para el hogar de ceramica pintados.</p>
             </div>
             <footer class="flex flex-wrap items-center gap-gutter-sm">
-              <button type="button" onclick="openQuickView(&#39;pulsera-miyuki&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-                <span data-design-text-token="label-lg">Vista rápida</span>
-              </button>
+              <a href="./catalogo.html?cat=bijuteria" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span><span data-design-text-token="label-lg">Ver más</span></a>
               <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20la%20Pulsera%20Miyuki%20y%20Cuarzo%20Rosa%20(Desde%20S%2F%2048)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
                 <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Pedir</span>
@@ -434,7 +441,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <!-- Item 5 -->
         <article data-category="bijuteria" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full grid grid-cols-1 sm:grid-cols-12 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm">
           <div class="sm:col-span-5 bg-light-surface-container-low">
-            <img src="./images/fotostudio/prod_collar_murano.webp" alt="Collar Murano y Piedras Semipreciosas" class="w-full h-full min-h-56 object-cover">
+            <img src="./images/fotostudio/ejemplo_bijuteria.webp" alt="Collar Murano y Piedras Semipreciosas" class="w-full h-full min-h-56 object-cover">
           </div>
           <div class="sm:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
             <div>
@@ -443,13 +450,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 75</span>
               </div>
               <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Pulseras Variadas</h3>
-              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">PuCristales murano, mostacillas checas y piedras semipreciosas engarzadas a mano. <span style="letter-spacing: 0.1px;">miyuki japonesas combinadas con perlas y cuarzo natural.</span></p>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Cristales murano, mostacillas checas y piedras semipreciosas engarzadas a mano. <span style="letter-spacing: 0.1px;">miyuki japonesas combinadas con perlas y cuarzo natural.</span></p>
             </div>
             <footer class="flex flex-wrap items-center gap-gutter-sm">
-              <button type="button" onclick="openQuickView(&#39;collar-murano&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-                <span data-design-text-token="label-lg">Vista rápida</span>
-              </button>
+              <a href="./catalogo.html?cat=bijuteria" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span><span data-design-text-token="label-lg">Ver más</span></a>
               <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesa%20el%20Collar%20Murano%20y%20Amatista%20(Desde%20S%2F%2075)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
                 <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Pedir</span>
@@ -470,13 +474,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 40</span>
               </div>
               <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Velas de motivos religiosos y decorativos</h3>
-              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Imágenes religiosas, cirios y figuras decorativas moldeadas en cera artesanal.</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Imágenes religiosas, cirios y figuras decorativas elaboradas en soya y parafina premium.</p>
             </div>
             <footer class="flex flex-wrap items-center gap-gutter-sm">
-              <button type="button" onclick="openQuickView(&#39;velas-santos&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-                <span data-design-text-token="label-lg">Vista rápida</span>
-              </button>
+              <a href="./catalogo.html?cat=cereria" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span><span data-design-text-token="label-lg">Ver más</span></a>
               <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesan%20las%20Velas%20de%20Santos%20y%20Cirios%20(Desde%20S%2F%2040)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
                 <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Pedir</span>
@@ -497,13 +498,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="font-mono text-mono-md font-bold text-light-primary tabular-nums" data-design-text-token="mono-md">Desde S/ 32</span>
               </div>
               <h3 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Jabones Artesanales</h3>
-              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Barras naturales de soya y parafina aromaticos para tu deleite.</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Jabones artesanales de glicerina con aromas naturales para el cuidado diario.</p>
             </div>
             <footer class="flex flex-wrap items-center gap-gutter-sm">
-              <button type="button" onclick="openQuickView(&#39;jabones-artesanales&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-                <span data-design-text-token="label-lg">Vista rápida</span>
-              </button>
+              <a href="./catalogo.html?cat=jabones_3d" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span><span data-design-text-token="label-lg">Ver más</span></a>
               <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesan%20los%20Jabones%20Artesanales%20(Desde%20S%2F%2032)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
                 <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Pedir</span>
@@ -527,10 +525,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Llaveros personalizados y artículos diversos en 3D</p>
             </div>
             <footer class="flex flex-wrap items-center gap-gutter-sm">
-              <button type="button" onclick="openQuickView(&#39;llaveros-3d&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-                <span data-design-text-token="label-lg">Vista rápida</span>
-              </button>
+              <a href="./catalogo.html?cat=jabones_3d" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span><span data-design-text-token="label-lg">Ver más</span></a>
               <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20me%20interesan%20los%20Llaveros%20Tejidos%20en%203D%20(Desde%20S%2F%2025)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
                 <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
                 <span data-design-text-token="label-lg">Pedir</span>
@@ -547,8 +542,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
         <!-- Artisan Card -->
         <div class="lg:col-span-7 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
-          <div class="md:col-span-5 rounded-lg overflow-hidden bg-light-surface-container-low">
-            <img src="./images/fotostudio/artesana_carla.webp" alt="Carla Vega Lomparte - Artesanías Tuky" class="w-full aspect-[3/4] object-cover">
+          <div class="md:col-span-5 rounded-lg overflow-hidden bg-light-surface-container-low relative group">
+            <img id="sobre-slider-img" src="./images/fotostudio/artesana_carla.webp" alt="Carla Vega Lomparte - Artesanías Tuky" class="w-full aspect-[3/4] object-cover transition-opacity duration-300">
+            <button type="button" onclick="moveSobreSlider(-1)" aria-label="Foto anterior" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/85 text-light-on-surface flex items-center justify-center shadow hover:bg-white">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">chevron_left</span>
+            </button>
+            <button type="button" onclick="moveSobreSlider(1)" aria-label="Siguiente foto" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/85 text-light-on-surface flex items-center justify-center shadow hover:bg-white">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">chevron_right</span>
+            </button>
+            <div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5 bg-black/35 px-2.5 py-1 rounded-full">
+              <span class="sobre-dot w-2 h-2 rounded-full bg-white"></span>
+              <span class="sobre-dot w-2 h-2 rounded-full bg-white/45"></span>
+              <span class="sobre-dot w-2 h-2 rounded-full bg-white/45"></span>
+              <span class="sobre-dot w-2 h-2 rounded-full bg-white/45"></span>
+            </div>
           </div>
           <div class="md:col-span-7 flex flex-col gap-gutter-md">
             <div>
@@ -586,6 +593,42 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
             <span data-design-text-token="label-lg">Enviar consulta por WhatsApp</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- Video Taller Section -->
+    <section id="taller" class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md">
+          <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">En el taller</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Cada pieza hecha a mano con dedicación</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+            Mira de cerca cómo cobran vida nuestras carteras tejidas, bijutería en piedras naturales, velas devocionales y detalles artesanales hechos con cariño en nuestro taller.
+          </p>
+          <a href="https://wa.me/51951407435?text=Hola%20Artesan%C3%ADas%20Tuky%2C%20vi%20el%20video%20de%20su%20taller%20y%20quiero%20cotizar%20una%20pieza." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Cotizar por WhatsApp</span>
+          </a>
+        </div>
+        <div class="lg:col-span-6 flex flex-col items-center gap-3">
+          <div class="relative w-full max-w-xs sm:max-w-sm aspect-[9/16] rounded-xl overflow-hidden bg-black border border-light-outline-variant shadow-md">
+            <video id="taller-vid-0" src="./video/taller.mp4" controls playsinline preload="metadata" class="w-full h-full object-cover"></video>
+            <video id="taller-vid-1" src="./video/taller_2.mp4" controls playsinline preload="metadata" class="hidden w-full h-full object-cover"></video>
+            <video id="taller-vid-2" src="./video/taller_3.mp4" controls playsinline preload="metadata" class="hidden w-full h-full object-cover"></video>
+            <button type="button" onclick="window.moveTallerVideo && window.moveTallerVideo(-1)" aria-label="Video anterior" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/85 text-light-on-surface flex items-center justify-center shadow hover:bg-white z-10">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">chevron_left</span>
+            </button>
+            <button type="button" onclick="window.moveTallerVideo && window.moveTallerVideo(1)" aria-label="Siguiente video" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/85 text-light-on-surface flex items-center justify-center shadow hover:bg-white z-10">
+              <span class="material-symbols-outlined text-base" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="window.setTallerVideo && window.setTallerVideo(0)" class="taller-dot px-3 py-1 rounded-full text-xs font-bold bg-light-primary text-light-on-primary">Video 1</button>
+            <button type="button" onclick="window.setTallerVideo && window.setTallerVideo(1)" class="taller-dot px-3 py-1 rounded-full text-xs font-bold bg-light-surface-container text-light-on-surface border border-light-outline-variant">Video 2</button>
+            <button type="button" onclick="window.setTallerVideo && window.setTallerVideo(2)" class="taller-dot px-3 py-1 rounded-full text-xs font-bold bg-light-surface-container text-light-on-surface border border-light-outline-variant">Video 3</button>
+          </div>
         </div>
       </div>
     </section>
@@ -633,7 +676,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <img src="./images/logo-tuky.webp" alt="Logo Artesanías Tuky" class="w-9 h-9 rounded-full object-cover">
         <div>
           <p class="font-headline text-title-md" data-design-text-token="title-md">Artesanías Tuky</p>
-          <p class="font-body text-body-sm opacity-90" data-design-text-token="body-sm">Textilería · Bijutería · Cerería · Jabones Artesanales</p>
+          <p class="font-body text-body-sm opacity-90" data-design-text-token="body-sm">Textilería · Bijutería · Cerería · Jabones Artesanales · Carla Vega Lomparte · Magdalena del Mar, Lima</p>
         </div>
       </div>
       <div class="flex flex-wrap items-center gap-gutter-lg">
@@ -647,6 +690,29 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </a>
       </div>
     </div>
+          <div
+          class="max-w-7xl mx-auto mt-6 pt-gutter-md border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-light-inverse-on-surface/75 uppercase">Desarrollo web &amp;
+            tecnología por:</span>
+          <a href="https://somosmarketingperu.com" target="_blank" rel="noopener noreferrer" class="smkp-credit-card"
+            aria-label="Realizado por Somos Marketing Perú E.I.R.L.">
+            <div class="cube-3d-wrapper nav-cube" aria-hidden="true">
+              <div class="cube-3d-inner">
+                <div class="cube-face cube-front"></div>
+                <div class="cube-face cube-back"></div>
+                <div class="cube-face cube-right"></div>
+                <div class="cube-face cube-left"></div>
+                <div class="cube-face cube-top"></div>
+                <div class="cube-face cube-bottom"></div>
+              </div>
+            </div>
+            <span class="official-wordmark">
+              <span class="wordmark-glyph"><img src="./images/smkp/cube-face-somos-oficial.png" alt="Somos" width="120"
+                  height="24"></span>
+              <small>MARKETING PERÚ E.I.R.L.</small>
+            </span>
+          </a>
+        </div>
   </footer>
 
   <!-- Quick View Modal -->
@@ -685,5 +751,67 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
 
 
+  <script src="./js/cookies.js" defer></script>
+
+  <script>
+    (function () {
+      const slides = [
+        './images/fotostudio/artesana_carla.webp',
+        './images/fotostudio/sobre_1.webp',
+        './images/fotostudio/sobre_2.webp',
+        './images/fotostudio/sobre_3.webp'
+      ];
+      let idx = 0;
+      function render() {
+        const img = document.getElementById('sobre-slider-img');
+        if (img) img.src = slides[idx];
+        document.querySelectorAll('.sobre-dot').forEach((d, i) => {
+          d.classList.toggle('bg-white', i === idx);
+          d.classList.toggle('bg-white/45', i !== idx);
+        });
+      }
+      window.moveSobreSlider = function (dir) {
+        idx = (idx + dir + slides.length) % slides.length;
+        render();
+      };
+      setInterval(() => window.moveSobreSlider(1), 5000);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      let vIdx = 0;
+      window.setTallerVideo = function (i) {
+        vIdx = (i + 3) % 3;
+        const vids = [
+          document.getElementById('taller-vid-0'),
+          document.getElementById('taller-vid-1'),
+          document.getElementById('taller-vid-2')
+        ];
+        vids.forEach((v, k) => {
+          if (!v) return;
+          if (k === vIdx) {
+            v.classList.remove('hidden');
+          } else {
+            v.pause();
+            v.classList.add('hidden');
+          }
+        });
+        document.querySelectorAll('.taller-dot').forEach((b, k) => {
+          const active = k === vIdx;
+          b.classList.toggle('bg-light-primary', active);
+          b.classList.toggle('text-light-on-primary', active);
+          b.classList.toggle('bg-light-surface-container', !active);
+          b.classList.toggle('text-light-on-surface', !active);
+          b.classList.toggle('border', !active);
+          b.classList.toggle('border-light-outline-variant', !active);
+        });
+      };
+      window.moveTallerVideo = function (dir) { window.setTallerVideo(vIdx + dir); };
+    })();
+  </script>
 </body></html>
+
+
+
 
